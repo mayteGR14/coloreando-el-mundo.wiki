@@ -1,0 +1,2 @@
+Una explicación e idea de como trabajar las emociones en los niños para lograr los objetivos 
+[¿Cómo trabajar las emociones?](https://blog.pearsonlatam.com/en-el-aula/como-trabajar-las-emociones-ninos-de-preescolar)
