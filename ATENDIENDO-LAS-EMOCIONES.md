@@ -1,0 +1,2 @@
+Se menciona una justificación con la importancia de la emociones en los pequeños para el desarrollo académico y en su vida cotidiana.
+[La importancia de las emociones para la educación](https://educacioninteligentesite.wordpress.com/2017/02/13/justificacion-fundamentacion/amp/)
